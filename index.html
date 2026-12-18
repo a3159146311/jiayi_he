@@ -1,16 +1,68 @@
 <!doctype html>
-<html>
+<html lang="zh-CN">
   <head>
-    <title>Hello</title>
-    <style>
-      h1 {
-        color: red;
-      }
-    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>何佳一 · 个人主页</title>
+    <meta name="description" content="何佳一的个人网站：作品集与技术博客" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>hello!</h1>
-    <h2>World!</h2>
-    jiayi he~ hello world!
+    <header class="site-header">
+      <nav class="container">
+        <a href="index.html" class="logo">Jiayi He</a>
+        <div class="nav-links">
+          <a href="index.html#projects">作品</a>
+          <a href="blog.html">博客</a>
+          <a href="resume.html">简历</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <!--
+        <img src="assets/avatar.jpg" alt="头像" class="avatar" />
+        -->
+        <h1>你好，我是何佳一 👋</h1>
+        <p class="tagline">
+          华东理工在读研究生。喜欢把想法做成能跑起来的东西，目前关注 Web
+          性能与交互体验。
+        </p>
+        <div class="social">
+          <a href="https://github.com/a3159146311">GitHub</a>
+          <a>Email: a3159146311@163.com</a>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>作品集</h2>
+        <div class="grid">
+          <a class="card" href="projects.html#p1">
+            <img src="assets/project-1.png" alt="" />
+            <h3>项目名称</h3>
+            <p>一句话说明：解决了什么问题，用了什么技术。</p>
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">JavaScript</span>
+          </a>
+          <!-- 复制 card 增加更多项目 -->
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>最新文章</h2>
+        <ul class="post-list">
+          <li>
+            <a href="blog/post-1.html">文章标题</a>
+            <time datetime="2026-12-18">2026-12-18</time>
+          </li>
+        </ul>
+        <a href="blog.html" class="more">查看全部 →</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2026 何佳一 · HTML/CSS</div>
+    </footer>
   </body>
 </html>
